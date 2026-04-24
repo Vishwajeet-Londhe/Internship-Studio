@@ -1,0 +1,105 @@
+.message-list {
+  list-style: none;
+  margin: 0;
+  padding: 18px 20px 22px;
+  display: grid;
+  gap: 10px;
+  min-height: 420px;
+  max-height: 56vh;
+  overflow-y: auto;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(248, 250, 252, 0.1)),
+    radial-gradient(circle at top right, rgba(125, 211, 252, 0.1), transparent 28%);
+}
+
+.message-row {
+  display: flex;
+}
+
+.message-row.mine {
+  justify-content: flex-end;
+}
+
+.message-row.theirs {
+  justify-content: flex-start;
+}
+
+.message-day {
+  justify-self: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.message-bubble {
+  max-width: min(72%, 560px);
+  border-radius: 22px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 6px;
+  box-shadow: 0 18px 30px rgba(15, 23, 42, 0.06);
+}
+
+.message-bubble p {
+  margin: 0;
+  color: #111827;
+  line-height: 1.58;
+  word-break: break-word;
+}
+
+.message-sender {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0f766e;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.message-attachment {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  font-size: 0.82rem;
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.message-attachment:hover {
+  text-decoration: underline;
+}
+
+.message-bubble time {
+  font-size: 0.76rem;
+  color: #64748b;
+}
+
+.message-bubble.mine {
+  background: linear-gradient(135deg, #ffe29a, #ffab9a);
+  border-bottom-right-radius: 8px;
+}
+
+.message-bubble.theirs {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(226, 232, 240, 0.92);
+  border-bottom-left-radius: 8px;
+}
+
+.message-placeholder {
+  height: 420px;
+  display: grid;
+  place-items: center;
+  color: #64748b;
+  padding: 0 20px;
+  font-size: 1rem;
+  text-align: center;
+}

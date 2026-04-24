@@ -1,0 +1,101 @@
+.message-composer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+  padding: 16px 18px 18px;
+  border-top: 1px solid rgba(226, 232, 240, 0.9);
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.message-composer__field {
+  display: grid;
+  gap: 10px;
+}
+
+.message-composer textarea {
+  width: 100%;
+  min-height: 74px;
+  resize: vertical;
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  border-radius: 20px;
+  padding: 15px 16px;
+  font: inherit;
+  line-height: 1.5;
+  background: rgba(255, 255, 255, 0.96);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.message-composer textarea:focus {
+  outline: none;
+  border-color: rgba(249, 115, 22, 0.55);
+  box-shadow: 0 0 0 4px rgba(251, 146, 60, 0.14);
+}
+
+.message-composer button {
+  border: none;
+  border-radius: 18px;
+  padding: 0 22px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #ffffff;
+  min-height: 74px;
+  align-self: start;
+  background: linear-gradient(135deg, #f97316, #fb7185);
+  box-shadow: 0 18px 28px rgba(249, 115, 22, 0.24);
+}
+
+.message-composer button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message-composer__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-picker {
+  border: 1px dashed rgba(148, 163, 184, 0.58);
+  border-radius: 999px;
+  padding: 8px 14px;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  color: #334155;
+  font-weight: 600;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.file-picker input {
+  display: none;
+}
+
+.message-composer__hint {
+  color: #94a3b8;
+  font-size: 0.82rem;
+}
+
+.message-composer__file {
+  margin: 0;
+  color: #475569;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .message-composer {
+    grid-template-columns: 1fr;
+  }
+
+  .message-composer button {
+    min-height: 52px;
+  }
+
+  .message-composer__footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

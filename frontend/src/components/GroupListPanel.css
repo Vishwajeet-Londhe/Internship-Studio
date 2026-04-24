@@ -1,0 +1,109 @@
+.group-list-panel {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 28px;
+  padding: 16px;
+  min-height: 520px;
+  box-shadow: 0 24px 38px rgba(15, 23, 42, 0.07);
+}
+
+.group-list-panel__header {
+  margin: 6px 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.group-list-panel__header h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.2rem;
+}
+
+.group-list-panel__header p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.group-list-panel__header span {
+  min-width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: #ecfeff;
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.group-list-panel__empty {
+  min-height: 240px;
+  display: grid;
+  place-items: center;
+  color: #64748b;
+  text-align: center;
+  padding: 20px;
+}
+
+.group-list-panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.group-list-item {
+  width: 100%;
+  border: 1px solid rgba(226, 232, 240, 0.92);
+  border-radius: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 14px 13px;
+  cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease, border-color 140ms ease;
+}
+
+.group-list-item:hover {
+  transform: translateY(-1px);
+  border-color: rgba(34, 197, 94, 0.2);
+  box-shadow: 0 14px 28px rgba(2, 6, 23, 0.08);
+}
+
+.group-list-item.active {
+  background: linear-gradient(135deg, #ecfeff, #eef2ff);
+  border-color: rgba(14, 165, 233, 0.24);
+}
+
+.group-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 18px;
+  color: #ffffff;
+  background: linear-gradient(130deg, #0ea5e9, #6366f1);
+  display: grid;
+  place-items: center;
+  font-size: 0.84rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.group-meta {
+  display: grid;
+  gap: 3px;
+}
+
+.group-name {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.group-members {
+  font-size: 0.82rem;
+  color: #6b7280;
+}

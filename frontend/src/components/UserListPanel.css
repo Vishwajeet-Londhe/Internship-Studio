@@ -1,0 +1,146 @@
+.user-list-panel {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 28px;
+  padding: 16px;
+  min-height: 520px;
+  box-shadow: 0 24px 38px rgba(15, 23, 42, 0.07);
+}
+
+.user-list-panel__header {
+  margin: 6px 8px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.user-list-panel__header h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.2rem;
+}
+
+.user-list-panel__header p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.user-list-panel__header span {
+  min-width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: #fff7ed;
+  color: #ea580c;
+  font-weight: 700;
+}
+
+.user-list-panel__empty {
+  min-height: 240px;
+  display: grid;
+  place-items: center;
+  color: #64748b;
+  text-align: center;
+  padding: 20px;
+}
+
+.user-list-panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.user-list-item {
+  width: 100%;
+  border: 1px solid rgba(226, 232, 240, 0.92);
+  border-radius: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 14px 13px;
+  cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease, border-color 140ms ease;
+}
+
+.user-list-item:hover {
+  transform: translateY(-1px);
+  border-color: rgba(251, 146, 60, 0.24);
+  box-shadow: 0 14px 28px rgba(2, 6, 23, 0.08);
+}
+
+.user-list-item.active {
+  background: linear-gradient(135deg, #fff7ed, #fff1f2);
+  border-color: rgba(251, 146, 60, 0.3);
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 18px;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 0.84rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.user-meta {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.user-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.user-name {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.user-email {
+  color: #94a3b8;
+  font-size: 0.78rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.user-dot.online {
+  background: #10b981;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15);
+}
+
+.user-dot.offline {
+  background: #cbd5e1;
+}
+
+.user-status {
+  font-size: 0.82rem;
+}
+
+.user-status.online {
+  color: #059669;
+}
+
+.user-status.offline {
+  color: #6b7280;
+}

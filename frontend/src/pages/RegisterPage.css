@@ -1,0 +1,35 @@
+.auth-page--register {
+  background:
+    radial-gradient(circle at 8% 18%, rgba(56, 189, 248, 0.24), transparent 22%),
+    radial-gradient(circle at 90% 15%, rgba(16, 185, 129, 0.22), transparent 20%),
+    linear-gradient(180deg, #f5fffd 0%, #eff6ff 100%);
+}
+
+.auth-page--register .auth-form button {
+  background: linear-gradient(130deg, #0f766e, #0ea5e9);
+}
+
+.password-input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-input-group input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 8px;
+  background: transparent !important;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}

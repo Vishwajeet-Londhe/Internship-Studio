@@ -1,0 +1,14 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Runtime storage
+storage/sessions/
+public/uploads/
+
+# Dependencies
+vendor/
+
+# Logs
+*.log
