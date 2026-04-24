@@ -1,4 +1,8 @@
-# Real-Time Chat Application
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/f2c82ec1-6dd1-43b0-85a6-f753caa15cb5" /># Real-Time Chat Application
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/82ff0bf8-004a-4edd-97f0-e22b801933aa" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/c413a22b-86cc-4a7f-a34f-9b901579ded1" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b50cf5f0-b3db-4983-a8ab-fca1ecc09d64" />
+
 
 This project is a real-time chat application built with:
 
